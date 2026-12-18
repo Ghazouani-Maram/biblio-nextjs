@@ -1,15 +1,11 @@
 # Bibliothèque du campus – TP 01 Next.js
 
-Projet réalisé dans le cadre du TP 01 du cours Next.js (App Router) de Nidhal Jelassi – TEK-UP, ING-4-CIM.
-
-**Stack :** Next.js 16 · App Router · JavaScript · ESLint · Bootstrap 5.3.9 (CDN)
-
 ## Lancer le projet
 
 Prérequis : Node.js ≥ 20.9 et npm.
 
 ```bash
-git clone <URL_DU_DEPOT>
+git clone https://github.com/Ghazouani-Maram/biblio-nextjs.git
 cd biblio
 npm install
 npm run dev        # http://localhost:3000
